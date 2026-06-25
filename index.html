@@ -29,34 +29,35 @@
                     <form action="">
 
                         <div id="mot"> Let's do this!</div>
-                        <div>
-                            <div class="label">
+                        
+                        <div class="row">
+                            <div>
                                 <label for="firstName">First Name:</label>
-                                <label for="lastName">Last Name</label>
+                                <input type="text" name="firstName" id="firstName" required>
                             </div>
-                            
-                            <div class="input">
-                                <input type="text" name="firstName" id="firstName">
-                                <input type="text" name="lastName" id="lastName">
+                            <div>
+                                <label for="lastName">Last Name:</label>
+                                <input type="text" name="lastName" id="lastName" required>
                             </div>
-
-                            <div class="label">
-                                <label for="email">Email</label>
-                                <label for="phoneNo">Phone Number</label>
+                        </div>
+                        <div class="row">
+                            <div>
+                                <label for="email">Email:</label>
+                                <input type="email" name="email" id="email" placeholder="xyz@gmail.com" required>
                             </div>
-
-                            <div class="input">
-                                <input type="email" name="email" id="email">
-                                <input type="text" name="phoneNo" id="phoneNo">
+                            <div>
+                                <label for="phoneNo">Phone Number:</label>
+                                <input type="number" name="phoneNo" id="phoneNo" required>
                             </div>
-                            
-                            <div class="label">
-                                <label for="password">Password</label>
+                        </div>
+                        <div class="row">
+                            <div>
+                                <label for="password">password</label>
+                                <input type="password" name="password" id="password" required>
+                            </div>
+                            <div>
                                 <label for="confirmPass">Confirm Password</label>
-                            </div>
-                            <div class="input">
-                                <input type="password" name="password" id="password" minlength="4" maxlength="10">
-                                <input type="password" name="confirmPass" id="confirmPass" minlength="4" maxlength="10">
+                                <input type="password" name="confirmPass" id="confirmPass" required>
                             </div>
                         </div>
                         <div id="soft"></div>
